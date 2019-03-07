@@ -3,7 +3,7 @@ The user-profile I am using is from the research I did at [week 2](https://githu
 
 ### Problem
 People that work in tech: software-engineers, web-developers, game-developers have the stereotype of being socially awkward. 
-When people are socially awkward or have social anxiety, a job like a programmer is according to multiple site like [tradeSchools.net](https://www.trade-schools.net/articles/with-social-anxiety.asp) and [socialAnxietyShortcuts.com](http://socialanxietyshortcuts.com/jobs-for-social-anxiety/) a good option.
+When people are socially awkward or have social anxiety, a job like a programmer is according to sites like [tradeSchools.net](https://www.trade-schools.net/articles/with-social-anxiety.asp) and [socialAnxietyShortcuts.com](http://socialanxietyshortcuts.com/jobs-for-social-anxiety/) a good option.
 
 [tradeSchools.com](https://www.trade-schools.net/articles/with-social-anxiety.asp) claims:
 > A lot of social anxiety sufferers turn to this career sector for good-paying jobs that can often be performed alone, or at least with limited interactions with others. But as they gain professional experience and grow their technological expertise, many of them also end up developing more confidence in their ability to handle a variety of social situations. Their fears of being judged by other people are frequently overcome by the fact that they receive a lot of respect for their skills. Look into roles like:
@@ -19,9 +19,9 @@ According to [mayoClinic.com](https://www.mayoclinic.org/diseases-conditions/soc
 - Worrying about embarrassing or humiliating yourself
 
 ### Conclusion
-People that work in tech are likely to have a form of social anxiety. If you work as a programmer, you have minimal social interactions in comparison to other jobs like a UX designer would. As mentioned above social anxiety makes it harder to talk with strangers. This insight set the basis for my **job story**:
+People that work in tech are more likely to have a form of social anxiety. This is because, if you work as a programmer, you have minimal social interactions in comparison to other jobs like a UX designer would. As mentioned above social anxiety makes it harder to talk with strangers. This insight set the basis for my **job story**:
 
-When I have trouble connecting with people and I know and want to start a conversation, I want to be able to get to know someone I am interested in, in an effortless and painless way, so I can start that first awkward conversation more easily.
+**When I** have trouble connecting with people that I don't know, **I want** to be able to get to know someone I am interested in, in an effortless and painless manner, **So I** can start that first awkward conversation more easily.
 
 
 
