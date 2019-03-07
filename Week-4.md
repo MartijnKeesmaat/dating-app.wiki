@@ -28,7 +28,7 @@ People that work in tech are more likely to have a form of social anxiety. This 
 ### Solution
 > A dating app feature for getting to know people more easily.
 
-When you see someone you want to connect with, you can send an ice-breaker. This is a series of image-pairs. You select the image, you like the most. When you completed the series, it will be sent to the other person. So, for example, you see two images, one of someone staying inside, watching a movie and an image of someone at a party. You click on the movie image and if the other does as well, you will see the result. Now you have an easier way of starting the conversation because you both prefer stay inside and watch a movie.
+When you see someone you want to connect with, you can send an ice-breaker. This is a series of image-pairs. You select the image, you like the most. When you completed the series, it will be sent to the other person. So, for example, you see two images, one of someone staying inside, watching a movie and an image of someone at a party. You click on the movie image and if the other does as well, you will see the result. Now you have an easier way of starting the conversation because you both prefer to stay inside and watch a movie.
 
 
 
