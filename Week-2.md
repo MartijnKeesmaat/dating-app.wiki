@@ -58,23 +58,16 @@ Below are the first sketches of the dating site. These were made to get a better
 
 <br>
 
-![Wireflow 1](https://uc4cf8c3561fdb6ee906ad59808c.previews.dropboxusercontent.com/p/thumb/AAVTNO38MNlmQqu30bsJkaWO69pKzalhZdNz6mYgjY9JA64abKICcjPTQHXX98OLLrvq-idjMexVw9qWyVOyFNg070_zW-UuNH34ZR0xcTLwUyWeOQhZost-zFiLFrSmBgBIhTWMRtXG1bpffZNdpFfgbbZFVFzCEp_euHucUNg5AJx6J4v3h7B280FUGYiyXU3BdwdecRFHvWK7mEJYw-bg6RbIwE7No56c1JQSI1tqHKKEPEaShW2SuwMwWhnKR7umgG4ilLgYuw5wbtPFERSBZO7d6LdpnxTMws7ZSMEt-PoLJUBeVFVtGqkvUeIQx_ygDXOgwsG3eYNlURq9N5zZ8QdRIJQJ966AtnQaaoNZvQ/p.png?size_mode=5)
+![](https://github.com/MartijnKeesmaat/dating-app/blob/master/hosted-images/app/sketch1.png?raw=true)
 
 <br>
 
-![b](https://uc1aa73436d2a284ef8296e1ca54.previews.dropboxusercontent.com/p/thumb/AAUuiuTPPPxTRBAEMfE2xYJfbS9nwfA1_2-V4Zd_RH9HTOQrTqCoX7uAZXBaA-IgEiiZi_McmW7jWGy1YtNIBruj3GFVsWgkwk9pFyYpgGN8WkmtkEBN1N1TT8EOtv7jcBaVitvxCdSTlJhR0cSF6bn-pQg0eGHk2E78XsztxjGTKYinVpVn_2CED2Q8ISFXfIYzryDFvPyk-GtNnIT20FsyNz18cECQUXvfxqjkEdo_gk2U-I30JRrjBOfHPjAUK47NCvsMcSrlZ75A3w8xwD86htF08SKSKJs7RzeIis4kirNniRwsp_4p5JWLh9BQBRgiirLi1b5PLX1MjnJY9TwV-kK9lInuMAMNEkOxMKEKmg/p.png?size_mode=5)
+![](https://github.com/MartijnKeesmaat/dating-app/blob/master/hosted-images/app/sketch2.png?raw=true)
 
 <br>
 
-![c](https://uca592d08afce1dcd876474e699c.previews.dropboxusercontent.com/p/thumb/AAVI3JlbOicv7fFWMIJSDuV1OPpUyOlWty1chcU_0WnmDij0k0w7cv70ud2KlDCxAm3DjsDbqoIrPzefrPlGy_7PDkpo8ZUxHlfyrMIof_Z5zXH8uLYTQHcLQyugz2kkMcyDV58Ytq-BXg6dhtT8mPJCHfm9EOGnlbZeMBHdbjbgy5v8UWTj-6Khhv6cNyBxGDerz_NDdYB3yaMwPEd496xPKS_653dzoKerx4lB1584rf6GXMOCUd2iggfDnnknJZgkzkpf9N40z9cMZpHEE-XYBaFbowJoCGT_Cvws0eOg7IIV4RnTL4LM-Mgr-igv1fjf_nkJJqbr_ZOnyBxtg3brj0ntiLnPxOE2-GYjxY8nRA/p.png?size_mode=5)
+![](https://github.com/MartijnKeesmaat/dating-app/blob/master/hosted-images/app/sketch3.png?raw=true)
 
-<br>
-
-![](https://uc86c536b0e0785e8bc7596c6ce4.previews.dropboxusercontent.com/p/thumb/AAUY0nyvbf6ozKsaFFbIc9OSrd7ZPFlUG6Ud-AvKNT5_HsRtGR0ay6nZFchDTcuAMpSI8Kd73SvvwzFgY99EB6EKWX70eYDXMxc8RnCHIC6bDAGvEw6210acwp87Cs-4jTrFPMwyVwoqSMztWeTzb3DNxYFKpP8JpQEQwiAQvGe6ZIZWmc0s6sURRb3c79LlUGURSeBdr7cbG3fRlZoZWFIPJshMpVBro7YcXs_g1r3_e5WxHgcjtAndH6wJrk_Kt_4fzqCd0hXlKIjgGlt0r5LODdHt43ytBm-yxLmtH-fCBoZh5kFs4Oy8NGYi4yG15JUZiXkt79DX76f0GPc_pXZfoeeLy3vosLQgkmVgIoCpxA/p.png?size_mode=5)
-
-
-
-[👉 Login to Invision to see the interactive version](https://projects.invisionapp.com/freehand/document/dEICVGTfd)
 
 <br>
 
@@ -83,10 +76,11 @@ Below you will see some of the first iterations of the site. The goal of these w
 
 <br>
 
-![mockup1](https://uc7a4823eb4fc77c014011344752.previews.dropboxusercontent.com/p/thumb/AAXqdAEHxMQaV423Q0VMrdc5zKbcer1R-oZmQEc1gv6A-AMp4aoAZeCPi9GSoHr0LWYTRlX-pPrTC4WcSyUAhbS9kXqBCFxHS0qhPz9j7ZtbymSj9uu4DAw62ANGYgbN8st3lEMuY14NHJaICixG8wVQQ4ew2EWkb02Q8cQnuGcOjtNqDxIeXkJWt4FldaJ8KysNrwkHCFoMmbnQb_4miGldYSA0oVnNrdgI1BINWQyzjyHL-jY0TFxomCi7Li_Oc5LqdfyYbl2tw0PgjG8D_p13/p.jpeg?size=2048x1536&size_mode=3)
+![](https://github.com/MartijnKeesmaat/dating-app/blob/master/hosted-images/app/profile.jpg?raw=true)
 
 <br>
 
-![mockup2](https://uc48d93d6a017d9925544ff11bef.previews.dropboxusercontent.com/p/thumb/AAXsD7pHatB6HBheGqhKmA7Sf7BcKBiopOOp1apD_3xG2KmWrRqkZ7FRcGQ3zeF54SWXgtvnfs5Sp22rkGnilqfwF_7alcTiNIKyblqDBtviR4B2tLLXiAVCIoEcUxjU73QsXwBvoYp6isdbIONi5GkUN8GiQf9rlZN0EUeUdWwF9ut0vx8bbVpSH6kaKgago2t811BIEJs-Vu47ui9fS0ZiZ_TtNEKKpdJMCHcuKOV4hPNMRIxKCgn_06RYSh86mDI11dX4yqTzaLtRfXzRGMOh/p.jpeg?size_mode=5)
+![](https://github.com/MartijnKeesmaat/dating-app/blob/master/hosted-images/app/search.jpg?raw=true)
 
 <br>
+
