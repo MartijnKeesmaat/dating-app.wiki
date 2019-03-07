@@ -35,13 +35,13 @@ People are concerned for their safety when they date online, with some of the ma
 <br>
 
 # Target audience, persona
-I will use the profile [Kaspersky.com](https://www.kaspersky.com/blog/online-dating-report/) defined and this job posting from [WKL Consultancy](https://nl.linkedin.com/jobs/view/1103724642) as a basis for my target audience during this project:
+I will use the profile [Kaspersky.com](https://www.kaspersky.com/blog/online-dating-report/) defined and this job posting from [Sysnel](https://nl.linkedin.com/jobs/view/software-engineer-at-sysnel-1142072954) as a basis for my target audience during this project:
 - 34 years old
 - Male
 - Device-savvy and has mobile devices
 - Works full-time
-- Works as an Engineering Manager at WKL Consultancy, Amsterdam
-- Specialized in linking scientists with the academic information needed for research.
+- Works as a software engineer at Sysnel
+- Socially awkward
 
 <br>
 
