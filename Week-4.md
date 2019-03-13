@@ -23,13 +23,20 @@ People that work in tech are more likely to have a form of social anxiety. This 
 
 **When I** have trouble connecting with people that I don't know, **I want** to be able to get to know someone I am interested in, in an effortless and painless manner, **So I** can start that first awkward conversation more easily.
 
-
-
 ### Solution
 > A dating app feature for getting to know people more easily.
 
 When you see someone you want to connect with, you can send an ice-breaker. This is a series of image-pairs. You select the image, you like the most. When you completed the series, it will be sent to the other person. So, for example, you see two images, one of someone staying inside, watching a movie and an image of someone at a party. You click on the movie image and if the other does as well, you will see the result. Now you have an easier way of starting the conversation because you both prefer to stay inside and watch a movie.
 
+#### Requirement list
+- **M** A modal that responds to a click, it should close on an inner-button and/or click on the overlay
+- **M** There should be a set of two options that can be selected by the user
+- **S** There are multiple sets of options
+- **M** If all options are selected the form will be submitted
+- **S** This form can be sent to another user
+- **C** The user can create an account to submit this/her details
+- **C** The user can attach a message to his/her submission
+ 
 ### Design
 ![](https://github.com/MartijnKeesmaat/dating-app/blob/master/hosted-images/app/ice.jpg?raw=true)
 
