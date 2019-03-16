@@ -1,8 +1,13 @@
-## Goals
-During this project, I have developed a few learning goals. I find it important to have personal goals to motivate myself and get the most out of the time I have to gain new knowledge and skills. The goals are:
-
-
-1. Get familiar with Node.js, learn the basics, understand it's use cases
-2. Get familiar with Object Oriented Programming (OOP)
-3. Get more comfortable with the command line, have a customized setup that works for me, learn git in the cl, limit the use of UI's and speed up my workflow.
-
+0. [Home](https://github.com/MartijnKeesmaat/dating-app/wiki)
+1. [Research](https://github.com/MartijnKeesmaat/dating-app/wiki/1_research)
+    1. [Competive analyses](https://github.com/MartijnKeesmaat/dating-app/wiki/1.1_Competitive-analyses)
+    2. [User intentions](https://github.com/MartijnKeesmaat/dating-app/wiki/1.2_User_intentions)
+    3. [Dating](https://github.com/MartijnKeesmaat/dating-app/wiki/1.3_Dating)
+2. [Concept](https://github.com/MartijnKeesmaat/dating-app/wiki/2_concept)
+    1. [User profile](https://github.com/MartijnKeesmaat/dating-app/wiki/2.1_user_profile)
+    2. [Page overview](https://github.com/MartijnKeesmaat/dating-app/wiki/2.2_page_overview)
+    3. [Problem-solution](https://github.com/MartijnKeesmaat/dating-app/wiki/2.3_problem_solution)
+        1. [Unused job stories](https://github.com/MartijnKeesmaat/dating-app/wiki/2.3.1_unused_job_stories)
+4. [Design](https://github.com/MartijnKeesmaat/dating-app/wiki/3_design)
+    1. [App overview](https://github.com/MartijnKeesmaat/dating-app/wiki/3.1_app_overview)
+    2. [Feature](https://github.com/MartijnKeesmaat/dating-app/wiki/3.2_feature)
