@@ -1,0 +1,3 @@
+- [Competive analyses](https://github.com/MartijnKeesmaat/dating-app/wiki/1.1_Competitive-analyses)
+- [User intentions](https://github.com/MartijnKeesmaat/dating-app/wiki/1.2_User_intentions)
+- [Dating](https://github.com/MartijnKeesmaat/dating-app/wiki/1.3_Dating)
