@@ -11,7 +11,6 @@
 4. [Design](https://github.com/MartijnKeesmaat/dating-app/wiki/3_design)
     1. [App overview](https://github.com/MartijnKeesmaat/dating-app/wiki/3.1_app_overview)
     2. [Feature](https://github.com/MartijnKeesmaat/dating-app/wiki/3.2_feature)
-    1. [Node.js](https://github.com/MartijnKeesmaat/dating-app/wiki/4.1_node.js)
 5. [Tech Stack](https://github.com/MartijnKeesmaat/dating-app/wiki/4._tech_stack)
     1. [Node.js](https://github.com/MartijnKeesmaat/dating-app/wiki/4.1_node.js)
         1. [Learn you node](https://github.com/MartijnKeesmaat/dating-app/wiki/4.1.1_learn_you_node)
