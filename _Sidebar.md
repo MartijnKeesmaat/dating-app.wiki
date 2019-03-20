@@ -19,4 +19,4 @@
     3. [PUG](https://github.com/MartijnKeesmaat/dating-app/wiki/4.3_pug)
     4. [Transfer assignment](https://github.com/MartijnKeesmaat/dating-app/wiki/4.4_transfer_assignment)
     5. [API requests](https://github.com/MartijnKeesmaat/dating-app/wiki/4.5_api_requests)
-    6. [PostCSS](https://github.com/MartijnKeesmaat/dating-app/wiki/4.6_PostCSS)
+    6. [PostCSS vs SASS](https://github.com/MartijnKeesmaat/dating-app/wiki/4.6_PostCSS-vs-SASS)
