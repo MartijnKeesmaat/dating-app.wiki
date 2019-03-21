@@ -20,4 +20,5 @@
     5. [API requests](https://github.com/MartijnKeesmaat/dating-app/wiki/4.5_api_requests)
     6. [PostCSS vs SASS](https://github.com/MartijnKeesmaat/dating-app/wiki/4.6_PostCSS-vs-SASS)
     7. [Database alternatives](https://github.com/MartijnKeesmaat/dating-app/wiki/4.7_database_alternatives)
+        1. [MongoDB notes](https://github.com/MartijnKeesmaat/dating-app/wiki/4.8.1_MongoDB_notes)
     8. [Database setup](https://github.com/MartijnKeesmaat/dating-app/wiki/4.8_database_setup)
